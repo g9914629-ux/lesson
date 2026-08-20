@@ -1,0 +1,36 @@
+.timer{
+    background-color: black;
+    color: white;
+    margin: 100px 400px 300px;
+    padding: 200px;
+    border-radius: 50px;
+}
+.timer-display{
+    font-size: 80px;
+    font-weight: bold;
+    text-align: center;
+}
+ .buttons{ 
+    font-size: 30px;
+    font-weight: 100px;
+    text-align: center;
+    margin: 12px;
+} 
+#startBtn{
+    margin: 10px;
+    padding: 3px 10px;
+    color: black;
+    background-color: white;
+}
+#pause{
+    margin: 10px;
+    padding: 3px 10px;
+    background-color: white;
+    color: black;
+}
+#reset{
+    margin: 10px; 
+    padding: 3px 10px;
+    background-color: white;
+    color: black;
+}

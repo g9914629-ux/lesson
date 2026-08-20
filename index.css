@@ -1,0 +1,433 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 1240px;
+    height: 44px;
+    display: flex;
+    margin: 40px auto;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+h1{
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 3%;
+}
+h1 span{
+    color: #4D77FF;
+}
+header a{
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 3%;
+    color: #121212;
+    text-decoration: none;
+}
+.sing-in{
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 3%;
+    width: 57px;
+    height: 20px;
+    border: none;
+    background-color: white;
+}
+.sing-up{
+    border-radius: 10px;
+    padding: 12px 22px;
+    background-color: #4D77FF;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 3%;
+    border: none;
+}
+.head-left{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+}
+.hero-text h1{
+    width: 700px;
+    height: 120px;
+    font-weight: 700;
+    font-size: 54px;
+    letter-spacing: 2%;
+    margin-top: 75px;
+}
+.hero-text p{
+    width: 580px;
+    height: 60px;
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 3%;
+    margin-top: 25px;
+    margin-right: 200px;
+    color: #696969;
+}
+.contact-1{
+    font-weight: 500;
+    font-size: 16px;
+    letter-spacing: 3%;
+    border-radius: 10px;
+    gap: 10px;
+    background-color: #4D77FF;
+    color: #FFFFFF;
+    padding: 10px 22px ;
+    margin-top: 15px;
+    border: none;
+}
+.soul h6{
+font-width: 700;
+font-size: 14px;
+letter-spacing: 3%;  
+color: #4D77FF;
+margin: 100px 585px 0;
+}
+.soul h1{
+font-weight: 700;
+font-size: 32px;
+letter-spacing: 1.5%;
+margin: 5px 400px;
+}
+.cards{
+background-color: #FFFFFF;
+display: flex;
+justify-content: space-between;
+margin-top: 20px;
+}
+.card{
+ width: 287px;
+ height: 226px;
+ border-top: 2px solid  #4D77FF;
+ margin: 26px;
+ padding: 47px 25px ;
+ box-shadow: 2px 4px 9px ;
+}
+.card-name{
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3%;
+    margin: 10px 0;
+}
+.cards p{
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: 3%;
+    color: #696969;
+}
+ h6{
+   font-weight: 700;
+   font-size: 14px;
+   letter-spacing: 3%;
+   color: #4D77FF;
+   margin-top: 40px ;
+   margin-bottom: 15px;
+}
+ h1{
+font-weight: 700;
+font-size: 32px;
+letter-spacing: 1.5%;
+}
+.Care p{
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 2% ;
+    color: #696969;
+    margin-top: 20px;
+}
+.marka{
+display: flex;
+align-items: center;
+}
+.mark{
+    margin: 5px;
+   
+}
+.form{
+    width: 1440px;
+    height: 670px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.find-doctor{
+    width: 531px;
+    height: 382px;
+}
+.form p{
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 3%;
+}
+.form span{
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 3%;
+    color: #696969;
+}
+.form-doctors img{
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+}
+.form button{
+    width: 142px;
+    height: 32px;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 3%;
+    color: #4D77FF;
+    background-color: #EDF1FF;
+    border: none;
+}
+.doc-card{
+    width: 142px;
+    height: 46px;
+    display: flex;
+    gap: 7px;
+}
+.form-doctors{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+    box-shadow: 4px 6px 10px;
+    width: 202px;
+    height: 256px;
+    padding: 18px 30px;
+    position: absolute;
+    top: 180px;
+    right: 600px;
+}
+.doc-img{
+    width: 516px;
+    height: 606px;
+    margin-top: 180px;
+    margin-right: 100px;
+   
+}
+.find-doctor button{
+    font-size: 16px;
+    letter-spacing: 3%;
+    border-radius: 10px;
+    gap: 10px;
+    background-color: #4D77FF;
+    color: #FFFFFF;
+    padding: 16px 16px;
+    margin-top: 15px;
+    height: 46px;
+    width: 190px;
+}
+.make button{
+    width: 236px;
+    height: 52px;
+    gap: 10px;
+    border-radius: 10px;
+    padding: 16px 36px;
+    background-color: #4D77FF;
+    font-size: 16px;
+    letter-spacing: 3%;
+    color: #FFFFFF;
+    border: none;
+}
+.People-img{
+    width: 611px;
+    height: 367px;
+    padding: 10px;
+    border-radius: 1px;
+}
+.make{
+   display: flex;
+   width: 2090px;
+   height: 389px;
+   margin-top: 160px;
+}
+.section{
+    margin-left: 160px;
+    gap: 10px;
+}
+.prosent h6{
+    font-weight: 700;
+    font-size: 14px;
+    gap: 10px;
+    margin: 100px 585px 0;
+    display: inline-flex;
+}
+.prosent h1{
+    font-weight: 700;
+    font-size: 32px;
+    letter-spacing: 1.5%;
+    margin: 5px 400px;
+    align-items: center;
+    text-align: center;
+}
+.cardS{
+    background-color: #FFFFFF;
+    display: flex;
+    margin-top: 20px;
+    width: 100%;
+    height: 193px;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    
+}
+.carD{
+     width: 295px;
+     height: 193px;
+     border-top: 2px solid  #4D77FF;
+     margin: 0;
+     padding: 47px 25px ;
+     box-shadow: 2px 4px 9px ;
+     text-align: center;
+    
+     border-bottom: 10px;
+     padding: 60px;
+}
+.carD h1{
+    font-weight: 700;
+    font-size: 32px;
+    letter-spacing: 3%;
+    margin-bottom: 15px;
+}
+.carD p{
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 3%;
+}
+.carD span{
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 3%;
+    color: #696969;
+    font-family: Manrope;
+    text-align: center;
+}
+.feedback{
+    width: 500;
+    height: 71;
+    top: 3143px;
+    left: 1535px;
+    margin-bottom: 95px;
+    gap: 10px;
+}
+.feedback h1{
+    font-weight: 700;
+    font-size: 32px;
+    letter-spacing: 1.5%;
+    margin-top: 111px;
+   margin-left: 400px;
+
+}
+.feedback span{
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1.5%;
+    color: #696969;
+    margin: 60px 60px;
+    left: 200px;
+    margin-left: 496px;
+}
+.boyLine{
+    width: 671px;
+    height: 447px;  
+    top: 3334px;
+    left: 1100px;
+}
+.img1{
+    right: 300px;
+    width: 400px;
+}
+.img2{
+    width: 390px;
+    position: absolute;
+    right:  890px;
+    top: 3090px;
+}
+.PatientsFeed {
+    width: 533px;
+    height: 160px;
+    font-family: Manrope;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 40px;
+    letter-spacing: 3%;
+}
+.near{
+    display: flex;
+}
+.PatientsFeed h5{
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 3%;
+    margin-top: 100px;
+}
+.PatientsFeed h6{
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 3%;
+    color: #696969;
+    margin: 0 0 200px 0;
+}
+footer{
+    width: 1226px;
+    height: 125px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+.foot-left{
+    width: 429px;
+}
+.foot-left h2{
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 3%;
+}
+.foot-left span{
+    color: #4D77FF;
+}
+.foot-left{
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 3%;
+}
+.foot-right{
+    width: 647px;
+    display: flex;
+    justify-content: space-between;
+}
+.foot-right .nav{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 10px;
+}
+.foot-right span{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 3%;
+}
+.foot-right a{
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1.5%;
+    color: #121212;
+    text-decoration: none;
+}
+.social{
+    display: flex;
+    gap: 7px;
+    margin-top: 10px;
+}

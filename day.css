@@ -1,0 +1,58 @@
+h5{
+    text-align: center;
+    text-transform: uppercase;
+    color: black;
+}
+img{
+    width: 800px;
+    height: 500px;
+    border-radius: 20px;
+    padding-left: 400px;
+    padding-right: 400px;
+}
+div{
+    text-align: center;
+    font-size: 49px;
+    color: rgb(47, 46, 46);
+}
+.part{
+    margin-top: 5px 20px 0px 20px;
+}
+p{
+    font-size: 18px;
+    color: rgb(62, 59, 59);
+    padding-left: 167px;
+    padding-right: 167px;
+}
+a{
+    text-transform: uppercase;
+    margin: 20px;
+    padding-left: 168px;
+}
+h3{
+    padding-left: 166px;
+    padding-right: 166px;
+}
+ul{
+    padding-left: 191px;
+}
+.avtor{
+    padding-left: 400px;
+}
+.image{
+    padding-left: 50px;
+}
+select{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    color: grey;
+}
+h1{
+     padding-left: 166px;
+    padding-right: 166px;
+}
+.link{
+    padding: 0;
+    color: black;
+}
